@@ -1,2 +1,3 @@
 # erp-inventory-billing-api
-ERP Inventory &amp; Billing System
+Enterprise ERP Inventory & Billing backend built with ASP.NET Core Web API
+
